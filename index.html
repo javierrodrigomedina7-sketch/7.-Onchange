@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #panel-color {
+            height: 200px;
+
+        }
+    </style>
+</head>
+<body>
+    <h1>Evento OnChange</h1>
+    <label for="lista-colores">Seleccione Color</label>
+    <select name="" onchange="cambiaColor()" id="lista-colores">
+        <option value="az">Azul</option>
+        <option value="ro">Rojo</option>
+        <option value="am">Amarillo</option>
+    </select>
+    <div id="panel-color">
+
+
+    </div>
+    <script>
+        function cambiaColor (){
+            //en la variable panel meto el objeto con el div "panel-color"
+            let panel = document.getElementById("panel-color");
+            //en la variable colorSeleccionado meto el valor actual del select "lista-colores"
+            let colorSeleccionado = document.getElementById("lista-colores").value;
+            if (colorSeleccionado=="az") {
+                //actualizo el color del panel con el color seleccionado
+                panel.style.backgroundColor = "blue";
+            }
+
+            if (colorSeleccionado=="ro") {
+                //actualizo el color del panel con el color seleccionado
+                panel.style.backgroundColor = "red";
+            }
+
+            if (colorSeleccionado=="am") {
+                //actualizo el color del panel con el color seleccionado
+                panel.style.backgroundColor = "yellow";
+            }
+        }
+    </script>
+</body>
+</html>

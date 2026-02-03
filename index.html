@@ -19,11 +19,31 @@
         <option value="ro">Rojo</option>
         <option value="am">Amarillo</option>
     </select>
+    <label for="nombre">Nombre:</label>
+    <input type="text" onblur="cambiaMayusculas()" name="nombre" id="nombre"> 
+
+    <label for="apellidos">Apellido:</label>
+    <input type="text" onblur="cambiaMayusculasApellidos()" name="apellidos" id="apellidos"> 
+
     <div id="panel-color">
 
 
     </div>
     <script>
+        function cambiaMayusculas(){
+           
+            document.getElementById("nombre").value = document.getElementById("nombre").value.toUpperCase();
+            
+        }
+
+        function cambiaMayusculasApellidos(){
+           
+            document.getElementById("apellidos").value = document.getElementById("apellidos").value.toUpperCase();
+            
+        }
+
+    
+
         function cambiaColor (){
             //en la variable panel meto el objeto con el div "panel-color"
             let panel = document.getElementById("panel-color");
